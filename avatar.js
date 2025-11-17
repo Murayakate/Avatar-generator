@@ -51,7 +51,6 @@ function saveAvatar() {
 
   //saving the avatar object to the array
   savedAvatars.push(newAvatar);
-  alert("Avatar saved!");
   localStorage.setItem("avatars", JSON.stringify(savedAvatars));
   console.log(savedAvatars);
   renderGallery();
