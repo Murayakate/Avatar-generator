@@ -1,0 +1,134 @@
+/* 1. Import a cool font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* --- Global Styles --- */
+body {
+  /* Use the new font */
+  font-family: 'Poppins', sans-serif;
+  
+  /* 2. Add your background image */
+  background-image: url('pexels-steve-1509534.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Makes image stay still on scroll */
+
+  color: #f5f1f0;
+  margin: 0;
+  padding: 20px;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #f1e9e9;
+  /* Add a subtle shadow to make text pop */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* --- "Glass" Builder Card --- */
+.builder {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 25px;
+  
+  /* 3. The "Glassmorphism" effect */
+  background-color: rgba(255, 255, 255, 0.15); /* Semi-transparent white */
+  backdrop-filter: blur(10px); /* This blurs the background behind it */
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* --- Inputs and Selects --- */
+#name-input, #style-select {
+  padding: 12px;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.5);
+  color: #333;
+}
+
+#name-input::placeholder {
+  color: #555;
+}
+
+/* --- Buttons --- */
+button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#generate-btn {
+  background-color: #007aff;
+  color: white;
+}
+#generate-btn:hover {
+  background-color: #2700b3;
+  transform: translateY(-2px);
+}
+
+/* ... (other buttons) ... */
+
+/* --- The Gallery --- */
+#gallery-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px 0;
+}
+
+/* --- The "Glass" Avatar Card --- */
+.avatar-card {
+  /* 3. The "Glass" effect again */
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  
+  padding: 15px;
+  text-align: center;
+  width: 150px;
+  transition: transform 0.2s ease;
+}
+
+.avatar-card:hover {
+  transform: translateY(-5px);
+}
+
+.avatar-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: #f9f9f9;
+}
+
+.avatar-card h3 {
+  color: #eae5e5;
+  margin: 10px 0 10px;
+  font-size: 1rem;
+}
+
+/* --- Delete Button Styling --- */
+.delete-btn {
+  background-color: #ff3b30; /* A clear "danger" color */
+  color: white;
+  width: 100%;
+  padding: 8px;
+  font-size: 0.8rem;
+}
+.delete-btn:hover {
+  background-color: #c70000;
+}

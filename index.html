@@ -1,0 +1,43 @@
+,<!DOCTYPE html>
+<html lang="en">    
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KM's Avatar Generator</title>
+    <link rel="stylesheet" href="styles.css">
+    </head>
+<body>
+  <h1>Kate Muraya's Avatar Generator</h1>
+
+  <section class="builder">
+    <h2>Create Your Avatar</h2>
+    
+    <input type="text" id="name-input" placeholder="Enter a name...">
+
+    <select id="style-select">
+      <option value="adventurer">Adventurer</option>
+      <option value="pixel-art">Pixel Art</option>
+      <option value="bottts">Robots</option>
+      <option value="miniavs">Minimalist</option>
+      <option value="micah">Simple</option>
+    </select>
+
+    <button id="generate-btn">Generate</button>
+
+    <div id="preview-avatar"></div>
+
+    <button id="save-btn">Save to Gallery</button>
+  </section>
+
+  
+  <h2>Your Gallery</h2>
+  <section id="gallery-container"></section>
+
+  <footer>
+    <p>&copy; 2025 Kate Muraya</p>
+    <p>Made by Vanilla JS</p>
+  </footer>
+
+  <script src="avatar.js " defer></script>
+</body>
+</html>
